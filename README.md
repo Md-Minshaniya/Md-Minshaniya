@@ -48,9 +48,6 @@
   <img src="https://skillicons.dev/icons?i=js" height="50" alt="JavaScript" />
   <img width="10" />
 
-  <img src="https://skillicons.dev/icons?i=ts" height="50" alt="TypeScript" />
-  <img width="10" />
-
   <img src="https://skillicons.dev/icons?i=react" height="50" alt="React Native" />
   <img width="10" />
 
@@ -58,13 +55,6 @@
   <img width="10" />
 
   <img src="https://skillicons.dev/icons?i=firebase" height="50" alt="Firebase" />
-  <img width="10" />
-
-  <img
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg"
-    height="50"
-    alt="Hibernate"
-  />
   <img width="10" />
 
   <img
@@ -95,7 +85,7 @@
 
 | Category | Skills |
 |---|---|
-| **Programming Languages** | Java, JavaScript, TypeScript, SQL |
+| **Programming Languages** | Java, JavaScript, SQL |
 | **Backend Development** | Spring Boot, Spring Security, Spring Data JPA, Hibernate, REST APIs, WebSocket |
 | **Mobile Development** | React Native, Expo, Expo Router, React Navigation, Context API, AsyncStorage |
 | **Databases and Services** | MySQL, Cloud Firestore, Firebase Realtime Database, Firebase Authentication, Firebase Storage |
